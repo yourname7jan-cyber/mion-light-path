@@ -1,1 +1,0 @@
-# mion-light-path
